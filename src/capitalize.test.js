@@ -8,3 +8,10 @@ test("two words", () => {
     expect(capitalize("web developer")).toBe("Web developer");
 });
 
+test("empty string", () => {
+    expect(capitalize("")).toBe("");
+});
+
+test("already capitalized", () => {
+    expect(capitalize("Zain")).toBe("Zain");
+});
